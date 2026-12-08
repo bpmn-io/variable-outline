@@ -38,7 +38,7 @@
     "@vitest/browser": "^4.1.11",
     "@vitest/browser-playwright": "^4.1.11",
     "bpmn-js": "^18.33.1",
-    "bpmn-js-properties-panel": "^5.65.1",
+    "bpmn-js-properties-panel": "^5.65.4",
     "camunda-bpmn-js": "^5.40.0",
     "eslint": "^9.39.5",
     "eslint-plugin-bpmn-io": "^2.4.0",
